@@ -56,6 +56,7 @@
 
 - **[Rustify-Reworked](https://github.com/mreclick/Rustify-Reworked)** — a fork of the Rustify project, reworked to fit my own setup.
 - **[Zapret-Spotify-IPFinder](https://github.com/mreclick/zapret-spotify-ipfinder)** — a batch script that finds working IPs for Spotify and updates the hosts file. Written with AI. (only for Russian people)
+- **[Zapret-Roblox-Fix-Images](https://github.com/mreclick/zapret-roblox-fixer)** — a windows bat script to auto-fix Roblox images when using zapret+DNS. Written with AI/ (only for Russian people)
 
 <p align="center">
   <picture>
