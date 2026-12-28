@@ -52,6 +52,33 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/mreclick/pseprite">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/project-pseprite-dark.svg?v=1">
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/project-pseprite-mobile-dark.svg?v=1">
+      <source media="(max-width: 600px)" srcset="./assets/profile/project-pseprite-mobile.svg?v=1">
+      <img src="./assets/profile/project-pseprite.svg?v=1" width="800" alt="Pseprite - pixel-art editor in your browser. Draw with layers, frames and palettes, then export PNG, GIF or sprite files." />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://mreclick.github.io/pseprite/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-site-dark.svg?v=0.1.10">
+      <img src="./assets/profile/btn-site.svg?v=0.1.10" width="166" height="44" alt="Open the Pseprite website" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/mreclick/pseprite">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-dark.svg?v=0.1.10">
+      <img src="./assets/profile/btn-source.svg?v=0.1.10" width="176" height="44" alt="View the Pseprite source on GitHub" />
+    </picture>
+  </a>
+</p>
+
 ### More projects
 
 - **[Rustify-Reworked](https://github.com/mreclick/Rustify-Reworked)** — a fork of the Rustify project, reworked to fit my own setup.
