@@ -55,10 +55,10 @@
 <p align="center">
   <a href="https://github.com/mreclick/pseprite">
     <picture>
-      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/project-pseprite-dark.svg?v=2">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/project-pseprite-mobile-dark.svg?v=2">
-      <source media="(max-width: 600px)" srcset="./assets/profile/project-pseprite-mobile.svg?v=2">
-      <img src="./assets/profile/project-pseprite.svg?v=2" width="800" alt="Pseprite - pixel-art editor in your browser. Draw with layers, frames and palettes, then export PNG, GIF or sprite files." />
+      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/pseprite-banner-dark.svg?v=1">
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/pseprite-banner-mobile-dark.svg?v=1">
+      <source media="(max-width: 600px)" srcset="./assets/profile/pseprite-banner-mobile.svg?v=1">
+      <img src="./assets/profile/pseprite-banner.svg?v=1" width="800" alt="Pseprite - pixel-art editor in your browser. Draw with layers, frames and palettes, then export PNG, GIF or sprite files." />
     </picture>
   </a>
 </p>
