@@ -11,7 +11,7 @@
   <image x="44" y="44" width="58" height="58" clip-path="url(#logo-clip)" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEiSURBVHhe7dChTUVhEEThVwRBgaEHHHVQEJKQIDG41wQt4HAoEgwN0MBD/5/gBsfOnUnG7W72nMOhaZpmUM7OL05/qfvjI+BW3R8fAbfq/vgIuFX3x0Wgz/ubpc+3V0ud9964CFQBFRAuQIDT99vSCqiACsgS4MPxwEaACqiAcAE+HA9sBKiACggX4MPxwEaACqiAcAE+HA9sBKiACggX4MPxwEaACqiAcAE+HA9sBKiACggX4MPxwEaACqiAcAE+/P7x9Wsfno5L3ff+v48AAtsKqICdCYgDNgJVQAXsXMD168vSy8e7pc57b1wEqoAK2LkAga3z3hsXgQS2zntvXAQS2DrvvXERSGDrvPfGR0DrfFwEts7HRWDrfFwEts5Pyw/DZJaJTOjYcwAAAABJRU5ErkJggg=="/>
   <text x="124" y="70" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.6" fill="#241C15">Psepixel</text>
   <rect x="254" y="50" width="64" height="24" rx="0" fill="#FFF4E8" stroke="#F3DFC9"/>
-  <text x="286" y="66" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', 'Courier New', monospace" font-size="11" fill="#9A4A12">v1.2.0</text>
+  <text x="286" y="66" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', 'Courier New', monospace" font-size="11" fill="#9A4A12">v1.3.0</text>
   <text x="124" y="92" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#6B5A4B">Pixel-art editor in your browser</text>
   <text x="44" y="138" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#3A2E24">Draw pixel art in a browser tab &#8212; layers, frames and palettes included.</text>
   <text x="44" y="164" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#3A2E24">Open, edit and export PNG, GIF or sprite files. No installation needed.</text>

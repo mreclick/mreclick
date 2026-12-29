@@ -55,10 +55,10 @@
 <p align="center">
   <a href="https://github.com/mreclick/psepixel">
     <picture>
-      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/psepixel-banner-dark.svg?v=1">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/psepixel-banner-mobile-dark.svg?v=1">
-      <source media="(max-width: 600px)" srcset="./assets/profile/psepixel-banner-mobile.svg?v=1">
-      <img src="./assets/profile/psepixel-banner.svg?v=1" width="800" alt="Psepixel - pixel-art editor in your browser. Draw with layers, frames and palettes, then export PNG, GIF or sprite files." />
+      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/psepixel-banner-dark.svg?v=2">
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/psepixel-banner-mobile-dark.svg?v=2">
+      <source media="(max-width: 600px)" srcset="./assets/profile/psepixel-banner-mobile.svg?v=2">
+      <img src="./assets/profile/psepixel-banner.svg?v=2" width="800" alt="Psepixel - pixel-art editor in your browser. Draw with layers, frames and palettes, then export PNG, GIF or sprite files." />
     </picture>
   </a>
 </p>
