@@ -53,6 +53,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/mreclick/ScreenGlass/releases">
+    <img src="https://img.shields.io/github/downloads/mreclick/ScreenGlass/total?style=for-the-badge&label=DOWNLOADS&color=3B7DED" alt="Total ScreenGlass downloads on GitHub" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/mreclick/psepixel">
     <picture>
       <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/psepixel-banner-dark.svg?v=0.1.10">
@@ -66,15 +72,15 @@
 <p align="center">
   <a href="https://mreclick.github.io/psepixel/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-site-dark.svg?v=0.1.10">
-      <img src="./assets/profile/btn-site.svg?v=0.1.10" width="166" height="44" alt="Open the Psepixel website" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-site-psepixel-dark.svg?v=1">
+      <img src="./assets/profile/btn-site-psepixel.svg?v=1" width="166" height="44" alt="Open the Psepixel website" />
     </picture>
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/mreclick/psepixel">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-dark.svg?v=0.1.10">
-      <img src="./assets/profile/btn-source.svg?v=0.1.10" width="176" height="44" alt="View the Psepixel source on GitHub" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-psepixel-dark.svg?v=1">
+      <img src="./assets/profile/btn-source-psepixel.svg?v=1" width="176" height="44" alt="View the Psepixel source on GitHub" />
     </picture>
   </a>
 </p>
