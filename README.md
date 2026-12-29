@@ -53,28 +53,28 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mreclick/pseprite">
+  <a href="https://github.com/mreclick/psepixel">
     <picture>
-      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/pseprite-banner-dark.svg?v=1">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/pseprite-banner-mobile-dark.svg?v=1">
-      <source media="(max-width: 600px)" srcset="./assets/profile/pseprite-banner-mobile.svg?v=1">
-      <img src="./assets/profile/pseprite-banner.svg?v=1" width="800" alt="Pseprite - pixel-art editor in your browser. Draw with layers, frames and palettes, then export PNG, GIF or sprite files." />
+      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/psepixel-banner-dark.svg?v=1">
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/psepixel-banner-mobile-dark.svg?v=1">
+      <source media="(max-width: 600px)" srcset="./assets/profile/psepixel-banner-mobile.svg?v=1">
+      <img src="./assets/profile/psepixel-banner.svg?v=1" width="800" alt="Psepixel - pixel-art editor in your browser. Draw with layers, frames and palettes, then export PNG, GIF or sprite files." />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://mreclick.github.io/pseprite/">
+  <a href="https://mreclick.github.io/psepixel/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-site-dark.svg?v=0.1.10">
-      <img src="./assets/profile/btn-site.svg?v=0.1.10" width="166" height="44" alt="Open the Pseprite website" />
+      <img src="./assets/profile/btn-site.svg?v=0.1.10" width="166" height="44" alt="Open the Psepixel website" />
     </picture>
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/mreclick/pseprite">
+  <a href="https://github.com/mreclick/psepixel">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-dark.svg?v=0.1.10">
-      <img src="./assets/profile/btn-source.svg?v=0.1.10" width="176" height="44" alt="View the Pseprite source on GitHub" />
+      <img src="./assets/profile/btn-source.svg?v=0.1.10" width="176" height="44" alt="View the Psepixel source on GitHub" />
     </picture>
   </a>
 </p>
