@@ -61,10 +61,10 @@
 <p align="center">
   <a href="https://github.com/mreclick/squeeze">
     <picture>
-      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/squeeze-banner-dark.svg?v=1.0.0">
-      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/squeeze-banner-mobile-dark.svg?v=1.0.0">
-      <source media="(max-width: 600px)" srcset="./assets/profile/squeeze-banner-mobile.svg?v=1.0.0">
-      <img src="./assets/profile/squeeze-banner.svg?v=1.0.0" width="800" alt="squeeze - local file compressor and converter in your browser. Compress images, audio, video and documents, convert files, and turn video into GIF." />
+      <source media="(prefers-color-scheme: dark) and (min-width: 601px)" srcset="./assets/profile/squeeze-banner-dark.svg?v=0.1.12">
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile/squeeze-banner-mobile-dark.svg?v=0.1.12">
+      <source media="(max-width: 600px)" srcset="./assets/profile/squeeze-banner-mobile.svg?v=0.1.12">
+      <img src="./assets/profile/squeeze-banner.svg?v=0.1.12" width="800" alt="squeeze - local file compressor and converter in your browser. Compress images, audio, video and documents, convert files, and turn video into GIF." />
     </picture>
   </a>
 </p>
@@ -72,15 +72,15 @@
 <p align="center">
   <a href="https://mreclick.github.io/squeeze/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-site-squeeze-dark.svg?v=1.0.0">
-      <img src="./assets/profile/btn-site-squeeze.svg?v=1.0.0" width="166" height="44" alt="Open the squeeze website" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-site-squeeze-dark.svg?v=0.1.12">
+      <img src="./assets/profile/btn-site-squeeze.svg?v=0.1.12" width="166" height="44" alt="Open the squeeze website" />
     </picture>
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/mreclick/squeeze">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-squeeze-dark.svg?v=1.0.0">
-      <img src="./assets/profile/btn-source-squeeze.svg?v=1.0.0" width="176" height="44" alt="View the squeeze source on GitHub" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn-source-squeeze-dark.svg?v=0.1.12">
+      <img src="./assets/profile/btn-source-squeeze.svg?v=0.1.12" width="176" height="44" alt="View the squeeze source on GitHub" />
     </picture>
   </a>
 </p>
